@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\Trabajo\BusquedaPractica\BusquedaPractica\bin\Debug\net10.0\BusquedaPractica.exe
+C:\Users\user\Desktop\Trabajo\BusquedaPractica\BusquedaPractica\bin\Debug\net10.0\BusquedaPractica.deps.json
+C:\Users\user\Desktop\Trabajo\BusquedaPractica\BusquedaPractica\bin\Debug\net10.0\BusquedaPractica.runtimeconfig.json
+C:\Users\user\Desktop\Trabajo\BusquedaPractica\BusquedaPractica\bin\Debug\net10.0\BusquedaPractica.dll
+C:\Users\user\Desktop\Trabajo\BusquedaPractica\BusquedaPractica\bin\Debug\net10.0\BusquedaPractica.pdb
+C:\Users\user\Desktop\Trabajo\BusquedaPractica\BusquedaPractica\obj\Debug\net10.0\BusquedaPractica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Trabajo\BusquedaPractica\BusquedaPractica\obj\Debug\net10.0\BusquedaPractica.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Trabajo\BusquedaPractica\BusquedaPractica\obj\Debug\net10.0\BusquedaPractica.AssemblyInfo.cs
+C:\Users\user\Desktop\Trabajo\BusquedaPractica\BusquedaPractica\obj\Debug\net10.0\BusquedaPractica.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Trabajo\BusquedaPractica\BusquedaPractica\obj\Debug\net10.0\BusquedaPractica.dll
+C:\Users\user\Desktop\Trabajo\BusquedaPractica\BusquedaPractica\obj\Debug\net10.0\refint\BusquedaPractica.dll
+C:\Users\user\Desktop\Trabajo\BusquedaPractica\BusquedaPractica\obj\Debug\net10.0\BusquedaPractica.pdb
+C:\Users\user\Desktop\Trabajo\BusquedaPractica\BusquedaPractica\obj\Debug\net10.0\BusquedaPractica.genruntimeconfig.cache
+C:\Users\user\Desktop\Trabajo\BusquedaPractica\BusquedaPractica\obj\Debug\net10.0\ref\BusquedaPractica.dll
